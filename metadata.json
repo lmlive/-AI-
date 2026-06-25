@@ -1,0 +1,6 @@
+{
+  "name": "Banana & GPT-Image AI Generator",
+  "description": "Generate stunning artwork using Google Banano (Gemini Image) and GPT-Image-2 engine with prompt enhancement, custom styles, aspect ratios, and image editing capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
